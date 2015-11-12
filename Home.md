@@ -3,8 +3,8 @@
 En esta guía vas a encontrar la teoría de soporte para las prácticas de PHP. La idea es que puedas volver sobre las clases si algo no quedó claro o si te perdiste algún tema.
 
 ### Temas cubiertos
-1. [Variables](../Variables)
-1. [Estructuras de control](../Estructuras-de-control)
+1. [[Variables|Variables]]
+1. [[Estructuras de control|Estructuras de control]]
 1. Funciones y alcances de variables
 1. Encabezados
 1. Includes
