@@ -1,5 +1,7 @@
 # ¡Bienvenid@ a la wiki de teoría para PHP!
 
+En esta guía vas a encontrar la teoría de soporte para las prácticas de PHP. La idea es que puedas volver sobre las clases si algo no quedó claro o si te perdiste algún tema.
+
 ### Temas cubiertos
 1. Variables
 1. Estructuras de control
