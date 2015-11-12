@@ -70,4 +70,4 @@ $emails = [
   'maria@mail.com',
 ];
 ```
-Si imprimimos el valor de `$emails[1]` por ejemplo, vemos el dato de rafaela@hotmail.com
+Si imprimimos el valor de `$emails[1]` por ejemplo, vemos el dato de rafaela@hotmail.com. Esto es porque PHP asigna automáticamente una clave numérica a cada item, y empieza a contarlas desde el número cero.
