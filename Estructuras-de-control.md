@@ -55,3 +55,17 @@ foreach($names as $name) {
 }
 ```
 En el código de arriba el bucle `foreach` recorre todos los elementos del arreglo `$names`. Por cada elemento asigna su valor a la variable `$name` y ejecuta el bloque de código que sigue.
+
+Si queremos tener disponible tanto la clave como el valor en cada vuelta del bucle, entonces debemos usar la siguiente sintaxis de `foreach`:
+```php
+$lastNames = [
+  'Juan' => 'Perez',
+  'Estela' => 'Martinez',
+  'Gisela' => 'Ordo',
+];
+
+foreach($lastNames as $name => $lastName) {
+  echo $name . " " . $lastName;
+}
+```
+De esta forma se le indica a `foreach` que recorra `$lastNames` "partiendo" cada dupla clave/valor de la forma `$name => $lastName`. La clave queda en la primer variable, y el valor queda en la segunda.
