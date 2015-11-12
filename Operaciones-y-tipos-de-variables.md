@@ -37,16 +37,16 @@ echo $firstName . " " . $lastName;
 Entre medio de las dos variables estamos concatenando una cadena de texto que representa un espacio, así el nombre se imprime separado del apellido.
 
 ### Tipos de datos
-**Strings: cadenas de texto**
+**Strings: cadenas de texto**<br>
 Este tipo corresponde a las variables que guardan texto: un nombre, dirección, dirección de mail, el capítulo de un libro, etc.
 
-**Integer & double: numéricas**
+**Integer & double: numéricas**<br>
 Pueden contener datos de números enteros, reales u otros. Se pueden realizar operaciones algebraicas sobre ellas.
 
-**Boolean: booleanos**
+**Boolean: booleanos**<br>
 Guardan un valor que solo puede ser verdadero o falso, representado por las palabras en inglés `true` y `false`.
 
-**Array: arreglos**
+**Array: arreglos**<br>
 Es el tipo de dato más complejo que vimos hasta ahora, es más que un tipo de dato: es una estructura.<br>
 Un arreglo es una colección de claves y valores de múltiples niveles. Nos sirve para guardar varios items de la misma característica, o items que contengan distintos valores pero que queramos mantener agrupados bajo una variable. Por ejemplo, abajo de se define un arreglo...
 ```php
