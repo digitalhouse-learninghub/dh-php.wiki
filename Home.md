@@ -13,7 +13,7 @@ En esta guía vas a encontrar la teoría de soporte para las prácticas de PHP. 
 1. Archivos y formato json
 
 ### La documentación es tu amiga.
-Siempre podés referirte a la documentación de php: [http://php.net/manual/es/](http://php.net/manual/es/)<br>
+Siempre podés referirte a la documentación de php: [http://php.net/manual/es/](http://php.net/manual/es/)
 Acá unos links específicos:
 - Referencia del lenguaje: [http://php.net/manual/es/langref.php](http://php.net/manual/es/langref.php)
 - Referencia de funciones: [http://php.net/manual/es/funcref.php](http://php.net/manual/es/funcref.php)
