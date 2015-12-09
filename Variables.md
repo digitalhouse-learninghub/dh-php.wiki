@@ -41,3 +41,7 @@ $cityAndCountry = "Buenos Aires, Argentina";
 Si luego, en otra porción de nuestro programa, nos encontramos con la variable `$x` vamos a tener que imprimir su valor para entender qué está guardando.<br>
 En cambio si nos encontramos con `$cityAndCountry`, directamente por el nombre de la variable vamos a poder _inferir_ cual es su contenido.<br>
 Otra buena práctica que se muestra en este ejemplo es escribir el código en inglés, para que desarrolladores de distintos países puedan entenderlo.
+
+----
+###### Referencia
+Para más información y detalle podés referirte a la documentación oficial de PHP sobre este tema: <http://php.net/manual/es/language.variables.php>
