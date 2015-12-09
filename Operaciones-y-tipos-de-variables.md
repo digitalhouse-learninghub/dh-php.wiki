@@ -71,3 +71,8 @@ $emails = [
 ];
 ```
 Si imprimimos el valor de `$emails[1]` por ejemplo, vemos el dato de rafaela@hotmail.com. Esto es porque PHP asigna automáticamente una clave numérica a cada item, y empieza a contarlas desde el número cero.
+
+----
+###### Referencia
+Para más información y detalle podés referirte a la documentación oficial de PHP sobre este tema: <http://php.net/manual/es/language.operators.php><br>
+<http://php.net/manual/es/language.types.php>
