@@ -69,3 +69,7 @@ foreach($lastNames as $name => $lastName) {
 }
 ```
 De esta forma se le indica a `foreach` que recorra `$lastNames` "partiendo" cada dupla clave/valor de la forma `$name => $lastName`. La clave queda en la primer variable, y el valor queda en la segunda.
+
+----
+###### Referencia
+Para más información y detalle podés referirte a la documentación oficial de PHP sobre este tema: <http://php.net/manual/es/language.control-structures.php>
