@@ -25,3 +25,38 @@ Del lado del servidor nuestro script ``prueba.php`` recibe y puede acceder a las
 echo $_GET['nombre']; // imprime "Maria"
 echo $_GET['email']; // imprime "maria@gmail.com"
 ```
+
+### Embed de PHP dentro de HTML
+La palabra "embed" en castellano no tiene buena traducción, pero podría definirse como "incrustar" o "insertar". A lo que se refiere es cómo convive el código HTML con el código PHP, de forma que se genere un resultado HTML en base a las variables y sentencias dinámicas de PHP.
+
+Para esto utilizamos las sentencias reservadas de PHP que indican donde empieza y termina nuestro código dinámico. Estas son:
+
+1. ``<?=`` para imprimir directamente un valor e insertarlo en el HTML.
+1. ``<?php`` y su cierre correspondiente ``?>`` para sentencias más largas de PHP que resulten en HTML.
+
+#### Ejemplos
+**Una variable dentro de un párrafo**: en este ejemplo asignamos un valor a una variable y luego lo insertamos dentro de un párrafo de HTML que contiene texto.
+
+```php
+<?php
+  $email = "info@digitalhouse.com";
+?>
+<p>
+  Para contactarnos podés enviar un mail a <?=$email?>.
+</p>
+```
+
+**Valores dentro de una tabla**: en el siguiente ejemplo declaramos un arreglo con varios datos, y luego los imprimimos para generar una tabla de HTML.
+
+```php
+<?php
+  $workingDays = ['Lunes', 'Martes', 'Miercoles', 'Jueves', 'Viernes'];
+?>
+<table>
+  <?php foreach($workingDays as $day) { ?>
+  <tr>
+    <td><?=$day?></td>
+  </tr>
+  <?php } ?>
+</table>
+```
