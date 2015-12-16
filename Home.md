@@ -5,8 +5,9 @@ En esta guía vas a encontrar la teoría de soporte para las prácticas de PHP. 
 ### Temas cubiertos
 1. [[Variables|Variables]]
 1. [[Estructuras de control|Estructuras de control]]
-1. Funciones y alcances de variables
+1. [[Requests y embed en HTML|Requests y embed en HTML]]
 1. Encabezados
+1. Funciones y alcances de variables
 1. Includes
 1. Cookies y sesiones
 1. Manejo de errores y debug
