@@ -6,12 +6,12 @@ En esta guía vas a encontrar la teoría de soporte para las prácticas de PHP. 
 1. [[Variables|Variables]]
 1. [[Estructuras de control|Estructuras de control]]
 1. [[Requests y embed en HTML|Requests y embed en HTML]]
-1. Encabezados
-1. Funciones y alcances de variables
-1. Includes
-1. Cookies y sesiones
-1. Manejo de errores y debug
-1. Archivos y formato json
+1. [[Encabezados|Encabezados]]
+1. [[Funciones y alcances de variables|Funciones y alcances de variables]]
+1. [[Includes|Includes]]
+1. [[Cookies y sesiones|Cookies y sesiones]]
+1. [[Manejo de errores y debug|Manejo de errores y debug]]
+1. [[Archivos y formato json|Archivos y formato json]]
 
 ### La documentación es tu amiga.
 Siempre podés referirte a la documentación de php: [http://php.net/manual/es/](http://php.net/manual/es/)<br>
