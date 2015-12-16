@@ -1,0 +1,19 @@
+### Requests de HTTP
+Un "request" es la definición en inglés de un "pedido". En este caso el pedido es el que hace la **máquina cliente** a la **máquina servidor**.<br>
+
+> **Máquina cliente**: La utiliza un usuario en su escritorio, casa, trabajo, etc. Está orientada a recibir comandos mediante teclado y mouse, y devolver resultados visuales en el monitor. En el caso de uso de internet, la máquina cliente interactúa con el servidor a través de un browser o explorador.
+
+> **Máquina servidor**: La administra un técnico y contiene los archivos, código y servicios que responden a los pedidos de la máquina cliente. Generalmente se accede de forma remota para administrarla.
+
+En la siguiente imagen se ilustra cómo fluye la comunicación entre cliente y servidor, mediante el protocolo HTTP. El mismo es simplemente un estándar de comunicación que indica cómo se establece el intercambio de datos.
+![Request de HTTP básico](https://mdn.mozillademos.org/files/4291/client-server.png)
+
+En nuestro universo de PHP, el servidor puede devolver dos tipos de datos:
+
+1. Archivos estáticos: imágenes, video, html. Son archivos que no cambian a menos que se editen, y cada vez que se pidan se verán iguales en el cliente.
+1. Archivos dinámicos: son scripts de php que tienen variables y por lo tanto pueden cambiar con cada pedido del cliente.
+
+#### Interpretando un pedido de HTTP dentro de PHP
+Cuando recibimos un pedido de http a una página nuestra que está escrita en php, tenemos a disposición variables especiales que nos permiten leer la información que el cliente nos mandó.<br>
+Estás variables están siempre presentes, se pueden acceder desde cualquier lugar de nuestro código y son ``$_GET`` y ``$_POST``. En ambos casos lo que recibimos es un arreglo con la combinación clave/valor de todos los parámetros que se enviaron a nuestra página.<br>
+Por ejemplo, 
