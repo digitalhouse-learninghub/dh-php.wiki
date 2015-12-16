@@ -17,8 +17,10 @@ En ambos casos se devuelve un archivo estático al cliente. Pero en el caso del 
 
 #### Interpretando un pedido de HTTP dentro de PHP
 Cuando recibimos un pedido de http a una página nuestra que está escrita en php, tenemos a disposición variables especiales que nos permiten leer la información que el cliente nos mandó.<br>
-Estás variables están siempre presentes, se pueden acceder desde cualquier lugar de nuestro código y son ``$_GET`` y ``$_POST``. En ambos casos lo que recibimos es un arreglo con la combinación clave/valor de todos los parámetros que se enviaron a nuestra página.<br>
-Por ejemplo, si el cliente pide la página ``http://localhost/prueba.php?nombre=Maria&email=maria@gmail.com``, del lado del servidor nuestro script ``prueba.php`` recibe las variables de la siguiente forma:
+Estás variables están siempre presentes, se pueden acceder desde cualquier lugar de nuestro código y son ``$_GET`` y ``$_POST``. En ambos casos lo que recibimos es un arreglo con la combinación clave/valor de todos los parámetros que se enviaron a nuestra página.
+
+Por ejemplo, el cliente pide la página ``http://localhost/prueba.php?nombre=Maria&email=maria@gmail.com``<br>
+Del lado del servidor nuestro script ``prueba.php`` recibe y puede acceder a las variables de la siguiente forma:
 ```php
 echo $_GET['nombre']; // imprime "Maria"
 echo $_GET['email']; // imprime "maria@gmail.com"
