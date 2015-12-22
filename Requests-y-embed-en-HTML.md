@@ -26,6 +26,32 @@ echo $_GET['nombre']; // imprime "Maria"
 echo $_GET['email']; // imprime "maria@gmail.com"
 ```
 
+#### Formularios
+
+Para enviar datos en forma de variables a una página de PHP se puede utilizar el método mencionado arriba: incluir las claves y valores en la URL. Otra forma de enviar datos es mediante un formulario.<br>
+Por ejemplo tenemos un documento de HTML que define el siguiente formulario:
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+  </head>
+  <body>
+    <form method="POST" action="getform.php">
+      <input type="email" name="email" />
+      <input type="submit" value="Enviar" />
+    </form>
+  </body>
+</html>
+```
+
+Al hacer click en el botón "Enviar", se hace un request por POST (indicado en el atributo "method" del formulario) a la página `getform.php` (indicado en el atributo "action" del formulario).<br>
+A partir de ahí, en nuestro documento `getform.php` tenemos acceso a las variables de la siguiente forma:
+```php
+// imprime el email que ingreso el usuario
+echo $_POST['email'];
+```
+
 ### Embed de PHP dentro de HTML
 La palabra "embed" en castellano no tiene buena traducción, pero podría definirse como "incrustar" o "insertar". A lo que se refiere es cómo convive el código HTML con el código PHP, de forma que se genere un resultado HTML en base a las variables y sentencias dinámicas de PHP.
 
