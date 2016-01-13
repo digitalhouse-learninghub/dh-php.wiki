@@ -5,3 +5,4 @@
  * [[Requests y embed en HTML|Requests y embed en HTML]]
  * [[Encabezados|Encabezados]]
  * [[Funciones y alcances de variables|Funciones y alcances de variables]]
+   * [[Detalles adicionales sobre uso de funciones|Detalles adicionales sobre uso de funciones]]
