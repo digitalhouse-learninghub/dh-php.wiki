@@ -1,0 +1,2 @@
+### Variables por referencia
+Cada función definida en nuestro código puede recibir un número de parámetros de entrada a utilizar en las operaciones que realice. [Como vimos en la explicación de alcances](Funciones-y-alcances-de-variables#alcances-de-variables), una variable que llega como parámetro contiene el valor que se envió en la llamada, pero dentro de la función es simplemente una copia de la variable original y su modificación no afecta a la original.
