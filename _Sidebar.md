@@ -4,3 +4,4 @@
  * [[Estructuras de control|Estructuras de control]]
  * [[Requests y embed en HTML|Requests y embed en HTML]]
  * [[Encabezados|Encabezados]]
+ * [[Funciones y alcances de variables|Funciones y alcances de variables]]
