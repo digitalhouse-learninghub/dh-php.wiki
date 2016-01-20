@@ -7,3 +7,5 @@ PHP es un lenguaje de "scripting". Esto quiere decir que no necesita compilarse,
 PHP también puede utilizarse desde el CLI (interfaz de línea de comando) para resolver necesidades del lado del servidor que no impliquen devolver algún resultado estándar al usuario (por ejemplo HTML).<br>
 En este caso se utiliza un ejecutable llamado simplemente `php` y se ejecuta por consola con el primer parámetro siendo el script a interpretar.<br>
 Por ejemplo, podemos escribir un script para copiar archivos a distintas carpetas del servidor. No tiene ninguna utilidad ejecutar este código a través de un browser, en su lugar podemos hacerlo desde la línea de comando y resultará más ligero, además de darnos las funcionalidades agregadas del CLI.
+
+Para más información sobre lo qué es y no es PHP: <http://php.net/manual/en/faq.general.php#faq.general.what>
