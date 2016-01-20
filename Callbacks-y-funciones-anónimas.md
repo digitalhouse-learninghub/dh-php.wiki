@@ -41,3 +41,16 @@ Para más información:
 * <http://php.net/manual/en/language.types.callable.php>
 * <http://php.net/manual/en/function.call-user-func.php>
 
+### Funciones anónimas
+Existe una forma aún más simple de utilizar callbacks; con funciones anónimas. De esta forma no necesitamos declarar nuestra función de callback y si no la vamos a utilizar más de una vez, nos ahorramos en declaraciones y ganamos en legibilidad de código.
+
+Retomando el ejemplo anterior, podemos reescribir el código para incrementar los valores del arreglo de la siguiente forma:
+```php
+$numbers = [1,2,3,4,5];
+modifyArrayValues($numbers, function(&$var) {
+  $var += 2;
+});
+```
+Como vemos, ahí mismo dentro de la llamada a `modifyArrayValues` se declara nuestra función callback que se debe utilizar para cada elemento del arreglo. Esta función no tiene nombre, por lo tanto se la denomina función anónima.
+
+Para más información: <http://php.net/manual/en/functions.anonymous.php>
