@@ -27,14 +27,14 @@ Este código modifica el arreglo de números y los incrementa a todos por 1, que
 
 Otro ejemplo es llamar a la misma función `modifyArrayValues` pero con una función de callback distinta:
 ```php
-function incrementVariable(&$var) {
-  $var += 2;
+function decrementVariable(&$var) {
+  $var -= 1;
 }
 
 $numbers = [1,2,3,4,5];
-modifyArrayValues($numbers, 'incrementVariable');
+modifyArrayValues($numbers, 'decrementVariable');
 ```
-Este código modifica el arreglo de números y los incrementa a todos por 2, quedando de la siguiente forma `[3,4,5,6,7]`.
+Este código modifica el arreglo de números y los incrementa a todos por 2, quedando de la siguiente forma `[0,1,2,3,4]`.
 
 Como se puede ver, uno de los usos de los callbacks es para encapsular funcionalidad e ir pasándola a través de distintos niveles de funciones.<br>
 Para más información:
