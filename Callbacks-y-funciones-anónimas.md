@@ -27,12 +27,12 @@ Este código modifica el arreglo de números y los incrementa a todos por 1, que
 
 Otro ejemplo es llamar a la misma función `modifyArrayValues` pero con una función de callback distinta:
 ```php
-function decrementVariable(&$var) {
+function decreaseVariable(&$var) {
   $var -= 1;
 }
 
 $numbers = [1,2,3,4,5];
-modifyArrayValues($numbers, 'decrementVariable');
+modifyArrayValues($numbers, 'decreaseVariable');
 ```
 Este código modifica el arreglo de números y los incrementa a todos por 2, quedando de la siguiente forma `[0,1,2,3,4]`.
 
